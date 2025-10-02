@@ -1,0 +1,2 @@
+service_name: nginx
+welcome_msg: "Hai, ini webserver kedua!"

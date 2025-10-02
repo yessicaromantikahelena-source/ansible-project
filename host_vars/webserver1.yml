@@ -1,0 +1,2 @@
+service_name: apache2
+welcome_msg: "Halo, ini webserver pertama!"

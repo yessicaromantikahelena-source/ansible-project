@@ -1,0 +1,2 @@
+welcome_msg: "Selamat datang di {{ inventory_hostname }}"
+html_path: /var/www/html/index.html
